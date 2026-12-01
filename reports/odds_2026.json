@@ -489,7 +489,7 @@
           "home_point": -3.0,
           "away_point": 3.0
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -503,7 +503,7 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 50.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
     },
@@ -525,7 +525,7 @@
           "home_point": 3.0,
           "away_point": -3.0
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -539,7 +539,7 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 44.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
     },
@@ -561,7 +561,7 @@
           "home_point": 3.5,
           "away_point": -3.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -575,7 +575,7 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 49.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
     },
@@ -597,7 +597,7 @@
           "home_point": -2.5,
           "away_point": 2.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -611,7 +611,7 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 50.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
     },
@@ -633,7 +633,7 @@
           "home_point": -3.5,
           "away_point": 3.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -647,7 +647,7 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 44.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
     },
@@ -669,7 +669,7 @@
           "home_point": 1.5,
           "away_point": -1.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -683,7 +683,7 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 38.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
     },
@@ -705,7 +705,7 @@
           "home_point": -9.5,
           "away_point": 9.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -719,7 +719,7 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 43.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
     },
@@ -741,7 +741,7 @@
           "home_point": -6.5,
           "away_point": 6.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -755,7 +755,7 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 41.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
     },
@@ -777,7 +777,7 @@
           "home_point": -4.5,
           "away_point": 4.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -791,7 +791,7 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 39.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
     },
@@ -813,7 +813,7 @@
           "home_point": -3.0,
           "away_point": 3.0
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -827,7 +827,7 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 52.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
     },
@@ -849,7 +849,7 @@
           "home_point": 4.5,
           "away_point": -4.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -863,7 +863,7 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 47.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
     },
@@ -885,7 +885,7 @@
           "home_point": 4.5,
           "away_point": -4.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -899,7 +899,7 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 43.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
     },
@@ -921,7 +921,7 @@
           "home_point": -2.5,
           "away_point": 2.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -935,7 +935,7 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 42.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
     },
@@ -957,7 +957,7 @@
           "home_point": 4.5,
           "away_point": -4.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "totals": {
         "opening": null,
@@ -971,21 +971,561 @@
           "source_updated_at": "2026-10-20T15:58:18Z",
           "point": 44.5
         },
-        "returned_at_last_check": true
+        "returned_at_last_check": false
       },
       "opening_target_at": "2026-10-18T07:00:00+00:00"
+    },
+    "2026_12_CAR_TB": {
+      "provider_event_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+      "home_team": "TB",
+      "away_team": "CAR",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": -3.5,
+          "away_point": 3.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": -3.5,
+          "away_point": 3.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 43.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 43.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-22T08:00:00+00:00"
+    },
+    "2026_13_KC_LA": {
+      "provider_event_id": "06e52a676b516186989e3b181a37c8a7",
+      "home_team": "LA",
+      "away_team": "KC",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 1.5,
+          "away_point": -1.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 1.5,
+          "away_point": -1.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 43.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 43.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
+    },
+    "2026_13_DET_ATL": {
+      "provider_event_id": "c94419ba8fb818fc36a5b21b526aab75",
+      "home_team": "ATL",
+      "away_team": "DET",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 4.5,
+          "away_point": -4.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 4.5,
+          "away_point": -4.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 52.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 52.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
+    },
+    "2026_13_JAX_CHI": {
+      "provider_event_id": "0236f9aa68d65ea03bd1ca025b749c20",
+      "home_team": "CHI",
+      "away_team": "JAX",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": -3.5,
+          "away_point": 3.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": -3.5,
+          "away_point": 3.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 47.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 47.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
+    },
+    "2026_13_CIN_CLE": {
+      "provider_event_id": "b447fab53534af892f98a74eae26c1c6",
+      "home_team": "CLE",
+      "away_team": "CIN",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 7.5,
+          "away_point": -7.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 7.5,
+          "away_point": -7.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 42.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 42.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
+    },
+    "2026_13_MIA_DEN": {
+      "provider_event_id": "9a55467e1cd6310ae2af20d8154612e1",
+      "home_team": "DEN",
+      "away_team": "MIA",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": -15.5,
+          "away_point": 15.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": -15.5,
+          "away_point": 15.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 36.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 36.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
+    },
+    "2026_13_GB_NO": {
+      "provider_event_id": "1ccb61b811b7aae4270df22a67e6459f",
+      "home_team": "NO",
+      "away_team": "GB",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 6.5,
+          "away_point": -6.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 6.5,
+          "away_point": -6.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 44.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 44.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
+    },
+    "2026_13_LAC_TB": {
+      "provider_event_id": "f8a92363386bd337975650879086cca6",
+      "home_team": "TB",
+      "away_team": "LAC",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": -6.5,
+          "away_point": 6.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": -6.5,
+          "away_point": 6.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 40.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 40.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
+    },
+    "2026_13_SF_NYG": {
+      "provider_event_id": "a5495c3360b3bb13da76ba23a675c9ef",
+      "home_team": "NYG",
+      "away_team": "SF",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 5.5,
+          "away_point": -5.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 5.5,
+          "away_point": -5.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 46.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 46.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
+    },
+    "2026_13_WAS_TEN": {
+      "provider_event_id": "ae3429e95ee704c7fd001cade20072d0",
+      "home_team": "TEN",
+      "away_team": "WAS",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 5.5,
+          "away_point": -5.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 5.5,
+          "away_point": -5.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 48.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 48.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
+    },
+    "2026_13_PHI_ARI": {
+      "provider_event_id": "f4897f48a5351881280f7598bd826408",
+      "home_team": "ARI",
+      "away_team": "PHI",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 4.5,
+          "away_point": -4.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 4.5,
+          "away_point": -4.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 38.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 38.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
+    },
+    "2026_13_BUF_NE": {
+      "provider_event_id": "4116dbff75ab7957b69c2152f204b74d",
+      "home_team": "NE",
+      "away_team": "BUF",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 9.5,
+          "away_point": -9.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 9.5,
+          "away_point": -9.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 43.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 43.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
+    },
+    "2026_13_CAR_MIN": {
+      "provider_event_id": "c186c605febd6370b292469c9151cfb3",
+      "home_team": "MIN",
+      "away_team": "CAR",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": -6.5,
+          "away_point": 6.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": -6.5,
+          "away_point": 6.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 42.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 42.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
+    },
+    "2026_13_HOU_PIT": {
+      "provider_event_id": "26bf8e165d2d273ed0772a355f07ab16",
+      "home_team": "PIT",
+      "away_team": "HOU",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 3.0,
+          "away_point": -3.0
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": 3.0,
+          "away_point": -3.0
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 40.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 40.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
+    },
+    "2026_13_DAL_SEA": {
+      "provider_event_id": "0db4646c964ecdff19957373fe707546",
+      "home_team": "SEA",
+      "away_team": "DAL",
+      "spreads": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": -6.5,
+          "away_point": 6.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "home_point": -6.5,
+          "away_point": 6.5
+        },
+        "returned_at_last_check": true
+      },
+      "totals": {
+        "opening": null,
+        "first_observed": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 51.5
+        },
+        "latest": {
+          "observed_at": "2026-12-01T00:54:23+00:00",
+          "source_updated_at": "2026-12-01T00:54:20Z",
+          "point": 51.5
+        },
+        "returned_at_last_check": true
+      },
+      "opening_target_at": "2026-11-29T08:00:00+00:00"
     }
   },
-  "fetched_at": "2026-10-20T15:58:52+00:00",
+  "fetched_at": "2026-12-01T00:54:23+00:00",
   "markets_requested": [
     "spreads",
     "totals"
   ],
   "coverage": {
-    "events_returned": 14,
-    "matched_events": 14,
+    "events_returned": 15,
+    "matched_events": 15,
     "unmatched_events": 0,
-    "spread_quotes": 14,
-    "total_quotes": 14
+    "spread_quotes": 15,
+    "total_quotes": 15
   }
 }

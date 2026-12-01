@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "Open-Meteo",
-  "attempted_at": "2026-10-20T15:58:51+00:00",
+  "attempted_at": "2026-12-01T00:53:23+00:00",
   "forecast_days": 16,
   "games": {
     "2026_01_NE_SEA": {
@@ -1016,7 +1016,7 @@
       "latitude": 41.8623,
       "longitude": -87.6167,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_07_PIT_NO": {
       "stadium": "Stade de France",
@@ -1037,7 +1037,7 @@
       "latitude": 48.9245,
       "longitude": 2.3601,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_07_CIN_BAL": {
       "stadium": "M&T Bank Stadium",
@@ -1058,7 +1058,7 @@
       "latitude": 39.278,
       "longitude": -76.6227,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_07_CLE_TEN": {
       "stadium": "Nissan Stadium",
@@ -1079,7 +1079,7 @@
       "latitude": 36.1665,
       "longitude": -86.7713,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_07_IND_MIN": {
       "stadium": "U.S. Bank Stadium",
@@ -1100,7 +1100,7 @@
       "latitude": 44.9738,
       "longitude": -93.2575,
       "roof": "indoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_07_MIA_NYJ": {
       "stadium": "MetLife Stadium",
@@ -1121,7 +1121,7 @@
       "latitude": 40.8135,
       "longitude": -74.0745,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_07_NYG_HOU": {
       "stadium": "Reliant Stadium",
@@ -1142,7 +1142,7 @@
       "latitude": 29.6847,
       "longitude": -95.4107,
       "roof": "retractable",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_07_SF_ATL": {
       "stadium": "Mercedes-Benz Stadium",
@@ -1163,7 +1163,7 @@
       "latitude": 33.7554,
       "longitude": -84.4008,
       "roof": "retractable",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_07_TB_CAR": {
       "stadium": "Bank of America Stadium",
@@ -1184,7 +1184,7 @@
       "latitude": 35.2258,
       "longitude": -80.8528,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_07_DEN_ARI": {
       "stadium": "State Farm Stadium",
@@ -1205,7 +1205,7 @@
       "latitude": 33.5276,
       "longitude": -112.2626,
       "roof": "retractable",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_07_GB_DET": {
       "stadium": "Ford Field",
@@ -1226,7 +1226,7 @@
       "latitude": 42.34,
       "longitude": -83.0456,
       "roof": "indoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_07_LA_LV": {
       "stadium": "Allegiant Stadium",
@@ -1247,7 +1247,7 @@
       "latitude": 36.0909,
       "longitude": -115.1833,
       "roof": "indoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_07_KC_SEA": {
       "stadium": "Lumen Field",
@@ -1268,7 +1268,7 @@
       "latitude": 47.5952,
       "longitude": -122.3316,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_07_DAL_PHI": {
       "stadium": "Lincoln Financial Field",
@@ -1289,7 +1289,7 @@
       "latitude": 39.9008,
       "longitude": -75.1675,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_CAR_GB": {
       "stadium": "Lambeau Field",
@@ -1310,7 +1310,7 @@
       "latitude": 44.5013,
       "longitude": -88.0622,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_ARI_DAL": {
       "stadium": "AT&T Stadium",
@@ -1331,7 +1331,7 @@
       "latitude": 32.7473,
       "longitude": -97.0945,
       "roof": "retractable",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_ATL_TB": {
       "stadium": "Raymond James Stadium",
@@ -1352,7 +1352,7 @@
       "latitude": 27.9759,
       "longitude": -82.5033,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_BAL_BUF": {
       "stadium": "Highmark Stadium",
@@ -1373,7 +1373,7 @@
       "latitude": 42.7747,
       "longitude": -78.7936,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_CLE_PIT": {
       "stadium": "Acrisure Stadium",
@@ -1394,7 +1394,7 @@
       "latitude": 40.4468,
       "longitude": -80.0158,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_IND_JAX": {
       "stadium": "EverBank Stadium",
@@ -1415,7 +1415,7 @@
       "latitude": 30.3239,
       "longitude": -81.6373,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_LV_NYJ": {
       "stadium": "MetLife Stadium",
@@ -1436,7 +1436,7 @@
       "latitude": 40.8135,
       "longitude": -74.0745,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_MIN_DET": {
       "stadium": "Ford Field",
@@ -1457,7 +1457,7 @@
       "latitude": 42.34,
       "longitude": -83.0456,
       "roof": "indoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_TEN_CIN": {
       "stadium": "Paycor Stadium",
@@ -1478,7 +1478,7 @@
       "latitude": 39.0954,
       "longitude": -84.516,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_LAC_LA": {
       "stadium": "SoFi Stadium",
@@ -1499,7 +1499,7 @@
       "latitude": 33.9535,
       "longitude": -118.3392,
       "roof": "covered_open_sides",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_KC_DEN": {
       "stadium": "Empower Field at Mile High",
@@ -1520,7 +1520,7 @@
       "latitude": 39.7439,
       "longitude": -105.0201,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_NE_MIA": {
       "stadium": "Hard Rock Stadium",
@@ -1541,7 +1541,7 @@
       "latitude": 25.958,
       "longitude": -80.2389,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_PHI_WAS": {
       "stadium": "Northwest Stadium",
@@ -1562,7 +1562,7 @@
       "latitude": 38.9076,
       "longitude": -76.8645,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_08_CHI_SEA": {
       "stadium": "Lumen Field",
@@ -1583,7 +1583,7 @@
       "latitude": 47.5952,
       "longitude": -122.3316,
       "roof": "outdoor",
-      "status": "available"
+      "status": "saved_pregame"
     },
     "2026_09_JAX_BAL": {
       "stadium": "M&T Bank Stadium",
@@ -1592,7 +1592,7 @@
       "latitude": 39.278,
       "longitude": -76.6227,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_CIN_ATL": {
       "stadium": "Bernabeu",
@@ -1601,7 +1601,7 @@
       "latitude": 40.4531,
       "longitude": -3.6883,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_CLE_NO": {
       "stadium": "Caesars Superdome",
@@ -1610,7 +1610,7 @@
       "latitude": 29.9511,
       "longitude": -90.0812,
       "roof": "indoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_DAL_IND": {
       "stadium": "Lucas Oil Stadium",
@@ -1619,7 +1619,7 @@
       "latitude": 39.7601,
       "longitude": -86.1639,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_DEN_CAR": {
       "stadium": "Bank of America Stadium",
@@ -1628,7 +1628,7 @@
       "latitude": 35.2258,
       "longitude": -80.8528,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_DET_MIA": {
       "stadium": "Hard Rock Stadium",
@@ -1637,7 +1637,7 @@
       "latitude": 25.958,
       "longitude": -80.2389,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_LA_WAS": {
       "stadium": "Northwest Stadium",
@@ -1646,7 +1646,7 @@
       "latitude": 38.9076,
       "longitude": -76.8645,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_NYG_PHI": {
       "stadium": "Lincoln Financial Field",
@@ -1655,7 +1655,7 @@
       "latitude": 39.9008,
       "longitude": -75.1675,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_NYJ_KC": {
       "stadium": "GEHA Field at Arrowhead Stadium",
@@ -1664,7 +1664,7 @@
       "latitude": 39.0489,
       "longitude": -94.4839,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_HOU_LAC": {
       "stadium": "SoFi Stadium",
@@ -1673,7 +1673,7 @@
       "latitude": 33.9535,
       "longitude": -118.3392,
       "roof": "covered_open_sides",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_LV_SF": {
       "stadium": "Levi's Stadium",
@@ -1682,7 +1682,7 @@
       "latitude": 37.403,
       "longitude": -121.97,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_ARI_SEA": {
       "stadium": "Lumen Field",
@@ -1691,7 +1691,7 @@
       "latitude": 47.5952,
       "longitude": -122.3316,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_GB_NE": {
       "stadium": "Gillette Stadium",
@@ -1700,7 +1700,7 @@
       "latitude": 42.0909,
       "longitude": -71.2643,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_TB_CHI": {
       "stadium": "Soldier Field",
@@ -1709,7 +1709,7 @@
       "latitude": 41.8623,
       "longitude": -87.6167,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_09_BUF_MIN": {
       "stadium": "U.S. Bank Stadium",
@@ -1718,7 +1718,7 @@
       "latitude": 44.9738,
       "longitude": -93.2575,
       "roof": "indoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_WAS_NYG": {
       "stadium": "MetLife Stadium",
@@ -1727,7 +1727,7 @@
       "latitude": 40.8135,
       "longitude": -74.0745,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_NE_DET": {
       "stadium": "FC Bayern Munich Stadium",
@@ -1736,7 +1736,7 @@
       "latitude": 48.2188,
       "longitude": 11.6247,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_BUF_NYJ": {
       "stadium": "MetLife Stadium",
@@ -1745,7 +1745,7 @@
       "latitude": 40.8135,
       "longitude": -74.0745,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_CAR_NO": {
       "stadium": "Caesars Superdome",
@@ -1754,7 +1754,7 @@
       "latitude": 29.9511,
       "longitude": -90.0812,
       "roof": "indoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_HOU_CLE": {
       "stadium": "Huntington Bank Field",
@@ -1763,7 +1763,7 @@
       "latitude": 41.5061,
       "longitude": -81.6995,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_JAX_TEN": {
       "stadium": "Nissan Stadium",
@@ -1772,7 +1772,7 @@
       "latitude": 36.1665,
       "longitude": -86.7713,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_KC_ATL": {
       "stadium": "Mercedes-Benz Stadium",
@@ -1781,7 +1781,7 @@
       "latitude": 33.7554,
       "longitude": -84.4008,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_MIA_IND": {
       "stadium": "Lucas Oil Stadium",
@@ -1790,7 +1790,7 @@
       "latitude": 39.7601,
       "longitude": -86.1639,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_MIN_GB": {
       "stadium": "Lambeau Field",
@@ -1799,7 +1799,7 @@
       "latitude": 44.5013,
       "longitude": -88.0622,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_LA_ARI": {
       "stadium": "State Farm Stadium",
@@ -1808,7 +1808,7 @@
       "latitude": 33.5276,
       "longitude": -112.2626,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_SEA_LV": {
       "stadium": "Allegiant Stadium",
@@ -1817,7 +1817,7 @@
       "latitude": 36.0909,
       "longitude": -115.1833,
       "roof": "indoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_SF_DAL": {
       "stadium": "AT&T Stadium",
@@ -1826,7 +1826,7 @@
       "latitude": 32.7473,
       "longitude": -97.0945,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_PIT_CIN": {
       "stadium": "Paycor Stadium",
@@ -1835,7 +1835,7 @@
       "latitude": 39.0954,
       "longitude": -84.516,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_10_LAC_BAL": {
       "stadium": "M&T Bank Stadium",
@@ -1844,7 +1844,7 @@
       "latitude": 39.278,
       "longitude": -76.6227,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_11_IND_HOU": {
       "stadium": "Reliant Stadium",
@@ -1853,7 +1853,7 @@
       "latitude": 29.6847,
       "longitude": -95.4107,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_11_ARI_KC": {
       "stadium": "GEHA Field at Arrowhead Stadium",
@@ -1862,7 +1862,7 @@
       "latitude": 39.0489,
       "longitude": -94.4839,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_11_BAL_CAR": {
       "stadium": "Bank of America Stadium",
@@ -1871,7 +1871,7 @@
       "latitude": 35.2258,
       "longitude": -80.8528,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_11_JAX_NYG": {
       "stadium": "MetLife Stadium",
@@ -1880,7 +1880,7 @@
       "latitude": 40.8135,
       "longitude": -74.0745,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_11_MIA_BUF": {
       "stadium": "Highmark Stadium",
@@ -1889,7 +1889,7 @@
       "latitude": 42.7747,
       "longitude": -78.7936,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_11_NO_CHI": {
       "stadium": "Soldier Field",
@@ -1898,7 +1898,7 @@
       "latitude": 41.8623,
       "longitude": -87.6167,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_11_TB_DET": {
       "stadium": "Ford Field",
@@ -1907,7 +1907,7 @@
       "latitude": 42.34,
       "longitude": -83.0456,
       "roof": "indoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_11_TEN_DAL": {
       "stadium": "AT&T Stadium",
@@ -1916,7 +1916,7 @@
       "latitude": 32.7473,
       "longitude": -97.0945,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_11_NYJ_LAC": {
       "stadium": "SoFi Stadium",
@@ -1925,7 +1925,7 @@
       "latitude": 33.9535,
       "longitude": -118.3392,
       "roof": "covered_open_sides",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_11_LV_DEN": {
       "stadium": "Empower Field at Mile High",
@@ -1934,7 +1934,7 @@
       "latitude": 39.7439,
       "longitude": -105.0201,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_11_PIT_PHI": {
       "stadium": "Lincoln Financial Field",
@@ -1943,7 +1943,7 @@
       "latitude": 39.9008,
       "longitude": -75.1675,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_11_MIN_SF": {
       "stadium": "Estadio Banorte",
@@ -1952,7 +1952,7 @@
       "latitude": 19.3029,
       "longitude": -99.1505,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_11_CIN_WAS": {
       "stadium": "Northwest Stadium",
@@ -1961,7 +1961,7 @@
       "latitude": 38.9076,
       "longitude": -76.8645,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_GB_LA": {
       "stadium": "SoFi Stadium",
@@ -1970,7 +1970,7 @@
       "latitude": 33.9535,
       "longitude": -118.3392,
       "roof": "covered_open_sides",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_CHI_DET": {
       "stadium": "Ford Field",
@@ -1979,7 +1979,7 @@
       "latitude": 42.34,
       "longitude": -83.0456,
       "roof": "indoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_PHI_DAL": {
       "stadium": "AT&T Stadium",
@@ -1988,7 +1988,7 @@
       "latitude": 32.7473,
       "longitude": -97.0945,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_KC_BUF": {
       "stadium": "Highmark Stadium",
@@ -1997,7 +1997,7 @@
       "latitude": 42.7747,
       "longitude": -78.7936,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_DEN_PIT": {
       "stadium": "Acrisure Stadium",
@@ -2006,7 +2006,7 @@
       "latitude": 40.4468,
       "longitude": -80.0158,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_ATL_MIN": {
       "stadium": "U.S. Bank Stadium",
@@ -2015,7 +2015,7 @@
       "latitude": 44.9738,
       "longitude": -93.2575,
       "roof": "indoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_BAL_HOU": {
       "stadium": "Reliant Stadium",
@@ -2024,7 +2024,7 @@
       "latitude": 29.6847,
       "longitude": -95.4107,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_LV_CLE": {
       "stadium": "Huntington Bank Field",
@@ -2033,7 +2033,7 @@
       "latitude": 41.5061,
       "longitude": -81.6995,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_NO_CIN": {
       "stadium": "Paycor Stadium",
@@ -2042,7 +2042,7 @@
       "latitude": 39.0954,
       "longitude": -84.516,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_NYG_IND": {
       "stadium": "Lucas Oil Stadium",
@@ -2051,7 +2051,7 @@
       "latitude": 39.7601,
       "longitude": -86.1639,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_NYJ_MIA": {
       "stadium": "Hard Rock Stadium",
@@ -2060,7 +2060,7 @@
       "latitude": 25.958,
       "longitude": -80.2389,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_TEN_JAX": {
       "stadium": "EverBank Stadium",
@@ -2069,7 +2069,7 @@
       "latitude": 30.3239,
       "longitude": -81.6373,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_SEA_SF": {
       "stadium": "Levi's Stadium",
@@ -2078,7 +2078,7 @@
       "latitude": 37.403,
       "longitude": -121.97,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_WAS_ARI": {
       "stadium": "State Farm Stadium",
@@ -2087,7 +2087,7 @@
       "latitude": 33.5276,
       "longitude": -112.2626,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_NE_LAC": {
       "stadium": "SoFi Stadium",
@@ -2096,7 +2096,7 @@
       "latitude": 33.9535,
       "longitude": -118.3392,
       "roof": "covered_open_sides",
-      "status": "outside_horizon"
+      "status": "past_unavailable"
     },
     "2026_12_CAR_TB": {
       "stadium": "Raymond James Stadium",
@@ -2105,7 +2105,7 @@
       "latitude": 27.9759,
       "longitude": -82.5033,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_KC_LA": {
       "stadium": "SoFi Stadium",
@@ -2114,7 +2114,7 @@
       "latitude": 33.9535,
       "longitude": -118.3392,
       "roof": "covered_open_sides",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_CIN_CLE": {
       "stadium": "Huntington Bank Field",
@@ -2123,7 +2123,7 @@
       "latitude": 41.5061,
       "longitude": -81.6995,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_DET_ATL": {
       "stadium": "Mercedes-Benz Stadium",
@@ -2132,7 +2132,7 @@
       "latitude": 33.7554,
       "longitude": -84.4008,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_GB_NO": {
       "stadium": "Caesars Superdome",
@@ -2141,7 +2141,7 @@
       "latitude": 29.9511,
       "longitude": -90.0812,
       "roof": "indoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_JAX_CHI": {
       "stadium": "Soldier Field",
@@ -2150,7 +2150,7 @@
       "latitude": 41.8623,
       "longitude": -87.6167,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_LAC_TB": {
       "stadium": "Raymond James Stadium",
@@ -2159,7 +2159,7 @@
       "latitude": 27.9759,
       "longitude": -82.5033,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_SF_NYG": {
       "stadium": "MetLife Stadium",
@@ -2168,7 +2168,7 @@
       "latitude": 40.8135,
       "longitude": -74.0745,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_WAS_TEN": {
       "stadium": "Nissan Stadium",
@@ -2177,7 +2177,7 @@
       "latitude": 36.1665,
       "longitude": -86.7713,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_MIA_DEN": {
       "stadium": "Empower Field at Mile High",
@@ -2186,7 +2186,7 @@
       "latitude": 39.7439,
       "longitude": -105.0201,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_PHI_ARI": {
       "stadium": "State Farm Stadium",
@@ -2195,7 +2195,7 @@
       "latitude": 33.5276,
       "longitude": -112.2626,
       "roof": "retractable",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_BUF_NE": {
       "stadium": "Gillette Stadium",
@@ -2204,7 +2204,7 @@
       "latitude": 42.0909,
       "longitude": -71.2643,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_CAR_MIN": {
       "stadium": "U.S. Bank Stadium",
@@ -2213,7 +2213,7 @@
       "latitude": 44.9738,
       "longitude": -93.2575,
       "roof": "indoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_HOU_PIT": {
       "stadium": "Acrisure Stadium",
@@ -2222,7 +2222,7 @@
       "latitude": 40.4468,
       "longitude": -80.0158,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_13_DAL_SEA": {
       "stadium": "Lumen Field",
@@ -2231,7 +2231,7 @@
       "latitude": 47.5952,
       "longitude": -122.3316,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_MIN_NE": {
       "stadium": "Gillette Stadium",
@@ -2240,7 +2240,7 @@
       "latitude": 42.0909,
       "longitude": -71.2643,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_ATL_CLE": {
       "stadium": "Huntington Bank Field",
@@ -2249,7 +2249,7 @@
       "latitude": 41.5061,
       "longitude": -81.6995,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_CHI_MIA": {
       "stadium": "Hard Rock Stadium",
@@ -2258,7 +2258,7 @@
       "latitude": 25.958,
       "longitude": -80.2389,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_DEN_NYJ": {
       "stadium": "MetLife Stadium",
@@ -2267,7 +2267,7 @@
       "latitude": 40.8135,
       "longitude": -74.0745,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_HOU_WAS": {
       "stadium": "Northwest Stadium",
@@ -2276,7 +2276,7 @@
       "latitude": 38.9076,
       "longitude": -76.8645,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_IND_PHI": {
       "stadium": "Lincoln Financial Field",
@@ -2285,7 +2285,7 @@
       "latitude": 39.9008,
       "longitude": -75.1675,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_NO_CAR": {
       "stadium": "Bank of America Stadium",
@@ -2294,7 +2294,7 @@
       "latitude": 35.2258,
       "longitude": -80.8528,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_TB_BAL": {
       "stadium": "M&T Bank Stadium",
@@ -2303,7 +2303,7 @@
       "latitude": 39.278,
       "longitude": -76.6227,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_TEN_DET": {
       "stadium": "Ford Field",
@@ -2312,7 +2312,7 @@
       "latitude": 42.34,
       "longitude": -83.0456,
       "roof": "indoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_LAC_LV": {
       "stadium": "Allegiant Stadium",
@@ -2321,7 +2321,7 @@
       "latitude": 36.0909,
       "longitude": -115.1833,
       "roof": "indoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_KC_CIN": {
       "stadium": "Paycor Stadium",
@@ -2330,7 +2330,7 @@
       "latitude": 39.0954,
       "longitude": -84.516,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_LA_SF": {
       "stadium": "Levi's Stadium",
@@ -2339,7 +2339,7 @@
       "latitude": 37.403,
       "longitude": -121.97,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_NYG_SEA": {
       "stadium": "Lumen Field",
@@ -2348,7 +2348,7 @@
       "latitude": 47.5952,
       "longitude": -122.3316,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_BUF_GB": {
       "stadium": "Lambeau Field",
@@ -2357,7 +2357,7 @@
       "latitude": 44.5013,
       "longitude": -88.0622,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_14_PIT_JAX": {
       "stadium": "EverBank Stadium",
@@ -2366,7 +2366,7 @@
       "latitude": 30.3239,
       "longitude": -81.6373,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "fetch_failed"
     },
     "2026_15_SF_LAC": {
       "stadium": "SoFi Stadium",
@@ -2946,9 +2946,9 @@
     }
   },
   "coverage": {
-    "available": 28,
-    "outside_horizon": 151,
-    "past_unavailable": 80,
-    "saved_pregame": 13
+    "fetch_failed": 30,
+    "outside_horizon": 64,
+    "past_unavailable": 137,
+    "saved_pregame": 41
   }
 }
