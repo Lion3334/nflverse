@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "Open-Meteo",
-  "attempted_at": "2026-12-01T00:53:23+00:00",
+  "attempted_at": "2026-12-04T12:40:17+00:00",
   "forecast_days": 16,
   "games": {
     "2026_01_NE_SEA": {
@@ -2105,7 +2105,7 @@
       "latitude": 27.9759,
       "longitude": -82.5033,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "past_unavailable"
     },
     "2026_13_KC_LA": {
       "stadium": "SoFi Stadium",
@@ -2114,277 +2114,637 @@
       "latitude": 33.9535,
       "longitude": -118.3392,
       "roof": "covered_open_sides",
-      "status": "fetch_failed"
+      "status": "past_unavailable"
     },
     "2026_13_CIN_CLE": {
       "stadium": "Huntington Bank Field",
       "kickoff": "2026-12-06T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-06T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 56.4,
+        "feels_like_f": 52.8,
+        "precipitation_probability": 11,
+        "precipitation_inches": 0.031,
+        "weather_code": 53,
+        "wind_mph": 10.9,
+        "gust_mph": 23.0,
+        "wind_direction_degrees": 143,
+        "conditions": "Drizzle"
+      },
       "latitude": 41.5061,
       "longitude": -81.6995,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_13_DET_ATL": {
       "stadium": "Mercedes-Benz Stadium",
       "kickoff": "2026-12-06T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-06T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 72.0,
+        "feels_like_f": 73.6,
+        "precipitation_probability": 44,
+        "precipitation_inches": 0.004,
+        "weather_code": 51,
+        "wind_mph": 9.9,
+        "gust_mph": 27.3,
+        "wind_direction_degrees": 183,
+        "conditions": "Light drizzle"
+      },
       "latitude": 33.7554,
       "longitude": -84.4008,
       "roof": "retractable",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_13_GB_NO": {
       "stadium": "Caesars Superdome",
       "kickoff": "2026-12-06T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-06T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 83.2,
+        "feels_like_f": 83.1,
+        "precipitation_probability": 49,
+        "precipitation_inches": 0.035,
+        "weather_code": 53,
+        "wind_mph": 17.7,
+        "gust_mph": 26.6,
+        "wind_direction_degrees": 201,
+        "conditions": "Drizzle"
+      },
       "latitude": 29.9511,
       "longitude": -90.0812,
       "roof": "indoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_13_JAX_CHI": {
       "stadium": "Soldier Field",
       "kickoff": "2026-12-06T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-06T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 48.4,
+        "feels_like_f": 44.6,
+        "precipitation_probability": 98,
+        "precipitation_inches": 0.063,
+        "weather_code": 61,
+        "wind_mph": 7.6,
+        "gust_mph": 12.1,
+        "wind_direction_degrees": 339,
+        "conditions": "Light rain"
+      },
       "latitude": 41.8623,
       "longitude": -87.6167,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_13_LAC_TB": {
       "stadium": "Raymond James Stadium",
       "kickoff": "2026-12-06T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-06T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 84.6,
+        "feels_like_f": 87.6,
+        "precipitation_probability": 0,
+        "precipitation_inches": 0.0,
+        "weather_code": 0,
+        "wind_mph": 9.6,
+        "gust_mph": 12.8,
+        "wind_direction_degrees": 162,
+        "conditions": "Clear"
+      },
       "latitude": 27.9759,
       "longitude": -82.5033,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_13_SF_NYG": {
       "stadium": "MetLife Stadium",
       "kickoff": "2026-12-06T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-06T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 49.6,
+        "feels_like_f": 42.5,
+        "precipitation_probability": 2,
+        "precipitation_inches": 0.0,
+        "weather_code": 3,
+        "wind_mph": 9.8,
+        "gust_mph": 16.1,
+        "wind_direction_degrees": 110,
+        "conditions": "Overcast"
+      },
       "latitude": 40.8135,
       "longitude": -74.0745,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_13_WAS_TEN": {
       "stadium": "Nissan Stadium",
       "kickoff": "2026-12-06T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-06T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 68.7,
+        "feels_like_f": 69.7,
+        "precipitation_probability": 99,
+        "precipitation_inches": 0.122,
+        "weather_code": 81,
+        "wind_mph": 12.5,
+        "gust_mph": 31.3,
+        "wind_direction_degrees": 191,
+        "conditions": "Rain showers"
+      },
       "latitude": 36.1665,
       "longitude": -86.7713,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_13_MIA_DEN": {
       "stadium": "Empower Field at Mile High",
       "kickoff": "2026-12-06T21:05:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-06T21:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 34.0,
+        "feels_like_f": 27.5,
+        "precipitation_probability": 38,
+        "precipitation_inches": 0.0,
+        "weather_code": 3,
+        "wind_mph": 5.3,
+        "gust_mph": 7.2,
+        "wind_direction_degrees": 36,
+        "conditions": "Overcast"
+      },
       "latitude": 39.7439,
       "longitude": -105.0201,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_13_PHI_ARI": {
       "stadium": "State Farm Stadium",
       "kickoff": "2026-12-06T21:05:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-06T21:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 61.8,
+        "feels_like_f": 55.6,
+        "precipitation_probability": 0,
+        "precipitation_inches": 0.0,
+        "weather_code": 0,
+        "wind_mph": 4.0,
+        "gust_mph": 4.9,
+        "wind_direction_degrees": 43,
+        "conditions": "Clear"
+      },
       "latitude": 33.5276,
       "longitude": -112.2626,
       "roof": "retractable",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_13_BUF_NE": {
       "stadium": "Gillette Stadium",
       "kickoff": "2026-12-06T21:25:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-06T21:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 40.0,
+        "feels_like_f": 33.5,
+        "precipitation_probability": 1,
+        "precipitation_inches": 0.0,
+        "weather_code": 2,
+        "wind_mph": 6.4,
+        "gust_mph": 13.6,
+        "wind_direction_degrees": 108,
+        "conditions": "Partly cloudy"
+      },
       "latitude": 42.0909,
       "longitude": -71.2643,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_13_CAR_MIN": {
       "stadium": "U.S. Bank Stadium",
       "kickoff": "2026-12-06T21:25:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-06T21:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 44.0,
+        "feels_like_f": 34.2,
+        "precipitation_probability": 4,
+        "precipitation_inches": 0.0,
+        "weather_code": 0,
+        "wind_mph": 10.8,
+        "gust_mph": 22.6,
+        "wind_direction_degrees": 318,
+        "conditions": "Clear"
+      },
       "latitude": 44.9738,
       "longitude": -93.2575,
       "roof": "indoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_13_HOU_PIT": {
       "stadium": "Acrisure Stadium",
       "kickoff": "2026-12-07T01:20:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-07T01:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 60.5,
+        "feels_like_f": 58.0,
+        "precipitation_probability": 95,
+        "precipitation_inches": 0.138,
+        "weather_code": 63,
+        "wind_mph": 12.8,
+        "gust_mph": 39.1,
+        "wind_direction_degrees": 183,
+        "conditions": "Rain"
+      },
       "latitude": 40.4468,
       "longitude": -80.0158,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_13_DAL_SEA": {
       "stadium": "Lumen Field",
       "kickoff": "2026-12-08T01:15:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-08T01:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 46.9,
+        "feels_like_f": 42.8,
+        "precipitation_probability": 19,
+        "precipitation_inches": 0.0,
+        "weather_code": 3,
+        "wind_mph": 4.7,
+        "gust_mph": 8.9,
+        "wind_direction_degrees": 145,
+        "conditions": "Overcast"
+      },
       "latitude": 47.5952,
       "longitude": -122.3316,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_MIN_NE": {
       "stadium": "Gillette Stadium",
       "kickoff": "2026-12-11T01:15:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-11T01:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 39.5,
+        "feels_like_f": 33.2,
+        "precipitation_probability": 38,
+        "precipitation_inches": 0.0,
+        "weather_code": 3,
+        "wind_mph": 5.4,
+        "gust_mph": 10.5,
+        "wind_direction_degrees": 225,
+        "conditions": "Overcast"
+      },
       "latitude": 42.0909,
       "longitude": -71.2643,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_ATL_CLE": {
       "stadium": "Huntington Bank Field",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-13T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 47.3,
+        "feels_like_f": 39.7,
+        "precipitation_probability": 12,
+        "precipitation_inches": 0.024,
+        "weather_code": 53,
+        "wind_mph": 13.1,
+        "gust_mph": 28.9,
+        "wind_direction_degrees": 194,
+        "conditions": "Drizzle"
+      },
       "latitude": 41.5061,
       "longitude": -81.6995,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_CHI_MIA": {
       "stadium": "Hard Rock Stadium",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-13T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 82.3,
+        "feels_like_f": 83.3,
+        "precipitation_probability": 25,
+        "precipitation_inches": 0.012,
+        "weather_code": 51,
+        "wind_mph": 16.0,
+        "gust_mph": 19.7,
+        "wind_direction_degrees": 140,
+        "conditions": "Light drizzle"
+      },
       "latitude": 25.958,
       "longitude": -80.2389,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_DEN_NYJ": {
       "stadium": "MetLife Stadium",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-13T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 52.9,
+        "feels_like_f": 45.0,
+        "precipitation_probability": 9,
+        "precipitation_inches": 0.0,
+        "weather_code": 1,
+        "wind_mph": 10.4,
+        "gust_mph": 19.0,
+        "wind_direction_degrees": 208,
+        "conditions": "Mostly clear"
+      },
       "latitude": 40.8135,
       "longitude": -74.0745,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_HOU_WAS": {
       "stadium": "Northwest Stadium",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-13T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 53.4,
+        "feels_like_f": 46.5,
+        "precipitation_probability": 15,
+        "precipitation_inches": 0.0,
+        "weather_code": 3,
+        "wind_mph": 10.3,
+        "gust_mph": 25.1,
+        "wind_direction_degrees": 207,
+        "conditions": "Overcast"
+      },
       "latitude": 38.9076,
       "longitude": -76.8645,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_IND_PHI": {
       "stadium": "Lincoln Financial Field",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-13T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 54.0,
+        "feels_like_f": 46.0,
+        "precipitation_probability": 12,
+        "precipitation_inches": 0.0,
+        "weather_code": 2,
+        "wind_mph": 11.5,
+        "gust_mph": 23.5,
+        "wind_direction_degrees": 209,
+        "conditions": "Partly cloudy"
+      },
       "latitude": 39.9008,
       "longitude": -75.1675,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_NO_CAR": {
       "stadium": "Bank of America Stadium",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-13T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 55.6,
+        "feels_like_f": 53.1,
+        "precipitation_probability": 19,
+        "precipitation_inches": 0.0,
+        "weather_code": 3,
+        "wind_mph": 4.5,
+        "gust_mph": 12.3,
+        "wind_direction_degrees": 127,
+        "conditions": "Overcast"
+      },
       "latitude": 35.2258,
       "longitude": -80.8528,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_TB_BAL": {
       "stadium": "M&T Bank Stadium",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-13T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 53.6,
+        "feels_like_f": 46.9,
+        "precipitation_probability": 16,
+        "precipitation_inches": 0.0,
+        "weather_code": 3,
+        "wind_mph": 8.8,
+        "gust_mph": 16.6,
+        "wind_direction_degrees": 207,
+        "conditions": "Overcast"
+      },
       "latitude": 39.278,
       "longitude": -76.6227,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_TEN_DET": {
       "stadium": "Ford Field",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-13T18:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 48.0,
+        "feels_like_f": 43.1,
+        "precipitation_probability": 13,
+        "precipitation_inches": 0.0,
+        "weather_code": 3,
+        "wind_mph": 8.0,
+        "gust_mph": 23.9,
+        "wind_direction_degrees": 232,
+        "conditions": "Overcast"
+      },
       "latitude": 42.34,
       "longitude": -83.0456,
       "roof": "indoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_LAC_LV": {
       "stadium": "Allegiant Stadium",
       "kickoff": "2026-12-13T21:05:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-13T21:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 52.0,
+        "feels_like_f": 45.8,
+        "precipitation_probability": 2,
+        "precipitation_inches": 0.0,
+        "weather_code": 2,
+        "wind_mph": 0.4,
+        "gust_mph": 1.8,
+        "wind_direction_degrees": 90,
+        "conditions": "Partly cloudy"
+      },
       "latitude": 36.0909,
       "longitude": -115.1833,
       "roof": "indoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_KC_CIN": {
       "stadium": "Paycor Stadium",
       "kickoff": "2026-12-13T21:25:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-13T21:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 54.1,
+        "feels_like_f": 51.5,
+        "precipitation_probability": 14,
+        "precipitation_inches": 0.004,
+        "weather_code": 51,
+        "wind_mph": 5.3,
+        "gust_mph": 16.1,
+        "wind_direction_degrees": 195,
+        "conditions": "Light drizzle"
+      },
       "latitude": 39.0954,
       "longitude": -84.516,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_LA_SF": {
       "stadium": "Levi's Stadium",
       "kickoff": "2026-12-13T21:25:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-13T21:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 58.4,
+        "feels_like_f": 52.1,
+        "precipitation_probability": 6,
+        "precipitation_inches": 0.0,
+        "weather_code": 0,
+        "wind_mph": 7.9,
+        "gust_mph": 8.5,
+        "wind_direction_degrees": 317,
+        "conditions": "Clear"
+      },
       "latitude": 37.403,
       "longitude": -121.97,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_NYG_SEA": {
       "stadium": "Lumen Field",
       "kickoff": "2026-12-13T21:25:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-13T21:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 43.0,
+        "feels_like_f": 39.1,
+        "precipitation_probability": 27,
+        "precipitation_inches": 0.0,
+        "weather_code": 3,
+        "wind_mph": 2.3,
+        "gust_mph": 4.9,
+        "wind_direction_degrees": 151,
+        "conditions": "Overcast"
+      },
       "latitude": 47.5952,
       "longitude": -122.3316,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_BUF_GB": {
       "stadium": "Lambeau Field",
       "kickoff": "2026-12-14T01:20:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-14T01:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 38.3,
+        "feels_like_f": 30.6,
+        "precipitation_probability": 8,
+        "precipitation_inches": 0.0,
+        "weather_code": 3,
+        "wind_mph": 6.7,
+        "gust_mph": 8.9,
+        "wind_direction_degrees": 200,
+        "conditions": "Overcast"
+      },
       "latitude": 44.5013,
       "longitude": -88.0622,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_14_PIT_JAX": {
       "stadium": "EverBank Stadium",
       "kickoff": "2026-12-15T01:15:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-15T01:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 68.5,
+        "feels_like_f": 72.0,
+        "precipitation_probability": 26,
+        "precipitation_inches": 0.0,
+        "weather_code": 3,
+        "wind_mph": 3.5,
+        "gust_mph": 5.6,
+        "wind_direction_degrees": 243,
+        "conditions": "Overcast"
+      },
       "latitude": 30.3239,
       "longitude": -81.6373,
       "roof": "outdoor",
-      "status": "fetch_failed"
+      "status": "available"
     },
     "2026_15_SF_LAC": {
       "stadium": "SoFi Stadium",
       "kickoff": "2026-12-18T01:15:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-18T01:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 72.3,
+        "feels_like_f": 63.9,
+        "precipitation_probability": 7,
+        "precipitation_inches": 0.0,
+        "weather_code": 1,
+        "wind_mph": 8.7,
+        "gust_mph": 6.3,
+        "wind_direction_degrees": 359,
+        "conditions": "Mostly clear"
+      },
       "latitude": 33.9535,
       "longitude": -118.3392,
       "roof": "covered_open_sides",
-      "status": "outside_horizon"
+      "status": "available"
     },
     "2026_15_SEA_PHI": {
       "stadium": "Lincoln Financial Field",
       "kickoff": "2026-12-19T22:00:00+00:00",
-      "forecast": null,
+      "forecast": {
+        "forecast_time": "2026-12-19T22:00:00+00:00",
+        "retrieved_at": "2026-12-04T12:40:17+00:00",
+        "temperature_f": 36.8,
+        "feels_like_f": 26.8,
+        "precipitation_probability": 16,
+        "precipitation_inches": 0.0,
+        "weather_code": 0,
+        "wind_mph": 8.9,
+        "gust_mph": 13.9,
+        "wind_direction_degrees": 338,
+        "conditions": "Clear"
+      },
       "latitude": 39.9008,
       "longitude": -75.1675,
       "roof": "outdoor",
-      "status": "outside_horizon"
+      "status": "available"
     },
     "2026_15_CHI_BUF": {
       "stadium": "Highmark Stadium",
@@ -2946,9 +3306,9 @@
     }
   },
   "coverage": {
-    "fetch_failed": 30,
-    "outside_horizon": 64,
-    "past_unavailable": 137,
+    "available": 30,
+    "outside_horizon": 62,
+    "past_unavailable": 139,
     "saved_pregame": 41
   }
 }
